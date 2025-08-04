@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kang Buah - Buah Segar Langsung dari Petani</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a
+        href="#"
+        class="logo"
+        aria-label="Kang Buah brand logo and site home link"
+        style="display: flex; align-items: center; gap: 8px"
+      >
+        <img
+          src="assets/logoNOBG.png"
+          alt="Logo Kang Buah"
+          style="height: 50px"
+        />
+      </a>
+
+      <nav aria-label="Primary navigation menu">
+        <ul>
+          <li><a href="#home" tabindex="0">Home</a></li>
+          <li><a href="#about" tabindex="0">About Us</a></li>
+          <li><a href="#product" tabindex="0">Product</a></li>
+          <li><a href="#howtoorder" tabindex="0">How to Order</a></li>
+        </ul>
+      </nav>
+      <div class="nav-right">
+        <div class="search-wrapper" role="search">
+          <input
+            type="search"
+            placeholder="Cari produk..."
+            aria-label="Search products"
+          />
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+            <path
+              d="M21 21l-4.35-4.35m1.75-4.4a7 7 0 11-14 0 7 7 0 0114 0z"
+              stroke="#017a3f"
+              stroke-width="2"
+              fill="none"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </div>
+        <div
+          class="user-icon"
+          role="button"
+          tabindex="0"
+          aria-label="User account menu"
+        >
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+            <circle cx="12" cy="7" r="4" />
+            <path d="M5.5,21a6.5,6.5 0 0113 0" />
+          </svg>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section
+        class="hero"
+        id="home"
+        role="banner"
+        aria-label="Headline and call to action with fresh fruit background"
+      >
+        <h1>Segarnya Buah & Bumbu Langsung ke Rumah</h1>
+        <p>
+          Pilih buah dan bumbu favoritmu, pesan via WA atau IG, dan nikmati
+          kesegaran tanpa keluar rumah. Praktis, sehat, hemat waktu!
+        </p>
+        <a href="https://wa.me/6288114909430" target="_blank">
+          <button class="btn-whatsapp" aria-label="Pesan Sekarang Via WhatsApp">
+            Pesan Sekarang Via WhatsApp
+          </button>
+        </a>
+      </section>
+
+      <section
+        class="about-us container"
+        id="about"
+        aria-labelledby="about-title"
+      >
+        <div class="about-text">
+          <strong id="about-title">About Us</strong>
+          <p>
+            KangBuahSegar adalah UMKM lokal yang menyediakan buah segar, buah
+            potong siap makan, dan bumbu giling murni tanpa pengawet. Kami hadir
+            untuk memudahkan kebutuhan dapur harian Anda dengan produk
+            berkualitas dan layanan antar langsung ke rumah.
+          </p>
+
+          <div class="vm-container">
+            <div class="card-vm" aria-label="Visi">
+              <div class="icon-label">
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="#009e65"
+                >
+                  <path
+                    d="M12 2a3 3 0 013 3c0 3-3 7-3 7s-3-4-3-7a3 3 0 013-3"
+                  ></path>
+                  <circle cx="12" cy="19" r="2"></circle>
+                </svg>
+                Visi
+              </div>
+              Menjadi pilihan utama masyarakat dalam memenuhi kebutuhan buah
+              segar, buah potong, dan bumbu dapur murni yang praktis, sehat, dan
+              terpercaya.
+            </div>
+
+            <div class="card-vm" aria-label="Misi">
+              <div class="icon-label">
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  fill="#fbbd35"
+                >
+                  <path
+                    d="M12 2a3 3 0 013 3c0 3-3 7-3 7s-3-4-3-7a3 3 0 013-3"
+                  ></path>
+                  <circle cx="12" cy="19" r="2"></circle>
+                </svg>
+                Misi
+              </div>
+              Memberikan kemudahan bagi pelanggan dalam memenuhi kebutuhan buah
+              segar, buah potong, dan bumbu dapur alami dengan layanan praktis,
+              higienis, dan siap antar ke rumah.
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="about-image-wrapper"
+          aria-label="Toko buah dan sayur segar dengan tampilan toko putih dan buah-buahan di luar toko"
+        >
+          <img
+            src="assets/tokoBuah.jpg"
+            alt="toko buah"
+            onerror="this.style.display='none'"
+          />
+        </div>
+      </section>
+
+      <section
+        class="product container"
+        id="product"
+        aria-labelledby="product-title"
+      >
+        <h2 id="product-title">Product</h2>
+        <div
+          class="product-list"
+          aria-label="List of available fresh fruits products"
+        >
+          <div class="product-card" tabindex="0" aria-describedby="desc-apel">
+            <img
+              src="assets/pisang.png"
+              alt="gambar pisang"
+              onerror="this.style.display='none'"
+            />
+            <span id="desc-apel">Pisang</span>
+          </div>
+          <div class="product-card" tabindex="0" aria-describedby="desc-sirsak">
+            <img
+              src="assets/duku.png"
+              alt="Buah sirsak segar dengan satu buah dibelah memperlihatkan isi daging buah putih"
+              onerror="this.style.display='none'"
+            />
+            <span id="desc-sirsak">Duku</span>
+          </div>
+          <div class="product-card" tabindex="0" aria-describedby="desc-sirsak">
+            <img
+              src="assets/pepaya.png"
+              alt="Buah sirsak segar dengan satu buah dibelah memperlihatkan isi daging buah putih"
+              onerror="this.style.display='none'"
+            />
+            <span id="desc-sirsak">Pepaya</span>
+          </div>
+          <div class="product-card" tabindex="0" aria-describedby="desc-jambu">
+            <img
+              src="assets/durian.png"
+              alt="Buah jambu merah segar dibelah setengah memperlihatkan isi merah muda"
+              onerror="this.style.display='none'"
+            />
+            <span id="desc-jambu">Durian</span>
+          </div>
+          <div class="product-card" tabindex="0" aria-describedby="desc-anggur">
+            <img
+              src="assets//melon.png"
+              alt="Buah anggur ungu segar masih berkelompok"
+              onerror="this.style.display='none'"
+            />
+            <span id="desc-anggur">Melon</span>
+          </div>
+          <div
+            class="product-card"
+            tabindex="0"
+            aria-describedby="desc-semangka"
+          >
+            <img
+              src="assets/naga.png"
+              alt="Buah semangka segar dengan satu potongan memperlihatkan warna merah dalam daging buah dan biji"
+              onerror="this.style.display='none'"
+            />
+            <span id="desc-semangka">Naga</span>
+          </div>
+          <div class="product-card" tabindex="0" aria-describedby="desc-sirsak">
+            <img
+              src="assets/rambutan.png"
+              alt="Buah sirsak segar dengan satu buah dibelah memperlihatkan isi daging buah putih"
+              onerror="this.style.display='none'"
+            />
+            <span id="desc-sirsak">Rambutan</span>
+          </div>
+          <div class="product-card" tabindex="0" aria-describedby="desc-sirsak">
+            <img
+              src="assets/apel.png"
+              alt="Buah sirsak segar dengan satu buah dibelah memperlihatkan isi daging buah putih"
+              onerror="this.style.display='none'"
+            />
+            <span id="desc-sirsak">Apel</span>
+          </div>
+          <div class="product-card" tabindex="0" aria-describedby="desc-sirsak">
+            <img
+              src="assets/semangka.png"
+              alt="Buah sirsak segar dengan satu buah dibelah memperlihatkan isi daging buah putih"
+              onerror="this.style.display='none'"
+            />
+            <span id="desc-sirsak">Semangka</span>
+          </div>
+          <div class="product-card" tabindex="0" aria-describedby="desc-sirsak">
+            <img
+              src="assets/nanas.png"
+              alt="Buah sirsak segar dengan satu buah dibelah memperlihatkan isi daging buah putih"
+              onerror="this.style.display='none'"
+            />
+            <span id="desc-sirsak">Nanas</span>
+          </div>
+          <div class="product-card" tabindex="0" aria-describedby="desc-sirsak">
+            <img
+              src="assets/jeruk.png"
+              alt="Buah sirsak segar dengan satu buah dibelah memperlihatkan isi daging buah putih"
+              onerror="this.style.display='none'"
+            />
+            <span id="desc-sirsak">Jeruk</span>
+          </div>
+        </div>
+
+        <div class="special-promo-row" aria-label="Special Promo products">
+          <div
+            class="special-promo-badge-container"
+            aria-hidden="true"
+            tabindex="-1"
+          >
+            <img
+              src="assets/Sale.png"
+              alt="Banner Promo Spesial Kang Buah"
+              class="special-promo-image"
+            />
+          </div>
+          <div
+            class="promo-product-card"
+            tabindex="0"
+            aria-describedby="desc-promo-apel1"
+          >
+            <div class="promo-discount-tag">-9%</div>
+            <img
+              src="assets/jeruk.png"
+              alt="Apel merah dan hijau segar, tampak 3 buah apel berdampingan"
+              onerror="this.style.display='none'"
+            />
+            <span id="desc-promo-apel1">Jeruk</span>
+          </div>
+          <div
+            class="promo-product-card"
+            tabindex="0"
+            aria-describedby="desc-promo-apel1"
+          >
+            <div class="promo-discount-tag">-9%</div>
+            <img
+              src="assets/rambutan.png"
+              alt="Apel merah dan hijau segar, tampak 3 buah apel berdampingan"
+              onerror="this.style.display='none'"
+            />
+            <span id="desc-promo-apel1">Rambutan</span>
+          </div>
+          <div
+            class="promo-product-card"
+            tabindex="0"
+            aria-describedby="desc-promo-apel1"
+          >
+            <div class="promo-discount-tag">-9%</div>
+            <img
+              src="assets/nanas.png"
+              alt="Apel merah dan hijau segar, tampak 3 buah apel berdampingan"
+              onerror="this.style.display='none'"
+            />
+            <span id="desc-promo-apel1">Jeruk</span>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="how-to-order container"
+        id="howtoorder"
+        aria-labelledby="howto-title"
+      >
+        <h2 id="howto-title">How To Order</h2>
+        <div class="order-info">
+          <div>
+            <h3>Untuk Pesanan</h3>
+            <div class="order-buttons" role="list">
+              <a
+                href="https://wa.me/6288114909430"
+                target="_blank"
+                class="btn-social btn-whatsapp-small"
+                aria-label="Order via WhatsApp"
+              >
+                <img src="assets/wa.png" alt="WhatsApp" class="icon-img" />
+                WhatsApp
+              </a>
+
+              <a
+                href="https://www.instagram.com/kangbuahsegar"
+                target="_blank"
+                class="btn-social btn-instagram"
+                aria-label="Order via Instagram"
+              >
+                <img src="assets/ig.png" alt="Instagram" class="icon-img" />
+                Instagram
+              </a>
+            </div>
+          </div>
+          <div class="vertical-separator" aria-hidden="true"></div>
+          <div>
+            <h3>Alamat Kami</h3>
+            <p class="address-text">
+              Jl. Melati Raya No. 23, RT.02/RW.05<br />
+              Kel. Cempaka Putih, Kec. Cilandak<br />
+              Jakarta Selatan, DKI Jakarta 12420
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-logo">
+          <img src="assets/Logo.jpg" alt="Logo Kang Buah" />
+          <p>
+            Jl. Melati Raya No. 23, RT.02/RW.05<br />
+            Kel. Cempaka Putih, Kec. Cilandak<br />
+            Jakarta Selatan, DKI Jakarta 12420
+          </p>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p>0881-1490-9430</p>
+          <p>example@gmail.com</p>
+        </div>
+
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="https://www.instagram.com/kangbuahsegar" target="_blank">
+              <img src="assets/ig.png" alt="Instagram" />
+            </a>
+            <a href="https://www.youtube.com/" target="_blank">
+              <img src="assets/youtube.png" alt="YouTube" />
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-map">
+          <img src="assets/Maps.png" alt="Lokasi di Peta" />
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Kang Buah. All rights reserved</p>
+      </div>
+    </footer>
+  </body>
+</html>
